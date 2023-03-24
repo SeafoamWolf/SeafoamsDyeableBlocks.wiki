@@ -1,13 +1,13 @@
-**Color Essence** is the main crafting item of this mod.  
-In order to craft it, you'll need each of the [Special Dyes](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Special-Dyes) and a diamond.  
-
-Color Essence has 128 durability, so you'll need to craft a new one when it breaks!  
+**Color Essence** is the main crafting item of this mod.   
+It only has 128 durability in its base form, so you'll need to craft a new one when it breaks!  
 
 ***
 
 **Color Essence Recipe** 
  
-![image](https://user-images.githubusercontent.com/124807123/218863939-2bb67d23-d57e-43bc-abfc-a55927fd908f.png)  
+In order to craft it, you'll need **Red Dye**, **Green Dye**, **Blue Dye**, and a **Diamond**.   
+
+![ColorEssence](https://user-images.githubusercontent.com/124807123/227633424-331d4535-0413-4fcc-b0c2-3467bba10cfe.png)
 
 
 ***
