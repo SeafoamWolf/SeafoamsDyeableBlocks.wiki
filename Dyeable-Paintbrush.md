@@ -1,5 +1,5 @@
-**Dyeable Paintbrush** is the item you'll use to dye all of the colored blocks in the mod.  
-You can color it the same way as regular dyeable armor, by combining vanilla dyes in a crafting table with it.  
+## The **Dyeable Paintbrush** is what lets you color blocks!
+You can color it the same way as leather armor, by combining vanilla dyes in a crafting table with it.  
 
 You can dye blocks in the world by right clicking them with a **Dyeable Paintbrush** in your hand, causing damage to the item.  
 
