@@ -1,4 +1,4 @@
-# Seafoam's Dyeable Blocks v1.2.0
+# Version 1.2.0 - Now Vanilla+
 Adjusted the mod to have a more Vanilla+ style of gameplay, and added in a new dyeable block!
 
 **Changes**
@@ -18,7 +18,7 @@ Adjusted the mod to have a more Vanilla+ style of gameplay, and added in a new d
 - Using a *Paintbrush* while in Creative Mode no longer damages it.
 - Fixed a forge-exclusive bug that made the creative tab text not show correctly.
 
-# Version 1.1.0 - Simplicity Update
+# Version 1.1.0 - Tweaks for Simplicity
 *The goal of this update was to tweak things that were irritating, create better textures, and fix bugs.*
 
 **Changes**
