@@ -4,7 +4,7 @@ Seafoam's Dyeable Blocks is a mod that adds full RGB dye support to specific blo
 ![Wiki Logo](https://user-images.githubusercontent.com/124807123/228618934-956b8b6f-0a32-4632-9b26-df3e2c557043.png)
 
 # Getting Started
-- Craft a [Color Essence](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Color-Essence) by putting **Red Dye**, **Green Dye**, **Blue Dye**, and an **Iron Ingot** into a Crafting Grid!
+- Craft a [Color Essence](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Color-Essence) by putting Red Dye, Green Dye, Blue Dye, and an Iron Ingot into a Crafting Grid!
 - Create a [Paintbrush](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Paintbrush) by stacking a Stick, [Color Essence](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Color-Essence), and a Feather in a Crafting Table!
 - Dye the [Paintbrush](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Paintbrush) in a crafting table like Leather Armor, then use it on a [Supported Block](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Supported-Blocks) to dye it!
 
