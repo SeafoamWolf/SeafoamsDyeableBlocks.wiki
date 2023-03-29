@@ -9,9 +9,6 @@ To get started,
 - Stack a **Stick**, [Color Essence](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Color-Essence), and a **Feather** in a crafting grid to create a [Paintbrush](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Dyeable-Paintbrush)!
 - Dye the [Paintbrush](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Dyeable-Paintbrush) in a crafting table like Leather Armor, then use it on a supported block to dye it!
 
-
-To get started, create a [Paintbrush](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Dyeable-Paintbrush) and dye it like Leather Armor.   
-Then, right click while holding the paintbrush on one of the supported blocks (listed in the FAQ below) to dye it!
 ## FAQ
 
 ### What blocks can be dyed?   
