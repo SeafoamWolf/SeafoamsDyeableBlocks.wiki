@@ -20,4 +20,4 @@ Try having multiple paintbrushes in your hotbar to liven up the world!
 
 ## Recipe  
    
-![Paintbrush](https://user-images.githubusercontent.com/124807123/227633932-f3a34e48-a273-4e57-ae6b-d533d1a127a1.png)
+![Paintbrush512x](https://user-images.githubusercontent.com/124807123/228621728-ddad94a9-5c56-4e21-b836-89db1a20d308.png)
