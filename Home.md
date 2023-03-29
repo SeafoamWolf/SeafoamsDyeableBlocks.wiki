@@ -1,5 +1,6 @@
 # Welcome to the Seafoam's Dyeable Blocks wiki!
-### Seafoam's Dyeable Blocks is a mod that adds full RGB dye support to specific blocks.   
+Seafoam's Dyeable Blocks is a mod that adds full RGB dye support to specific blocks.   
+   
 ![Wiki Logo](https://user-images.githubusercontent.com/124807123/228618934-956b8b6f-0a32-4632-9b26-df3e2c557043.png)
 
 ## Getting Started
