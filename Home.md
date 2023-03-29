@@ -15,13 +15,7 @@ Then, right click while holding the paintbrush on one of the supported blocks (l
 ## FAQ
 
 ### What blocks can be dyed?   
-As of version 1.2.0, the following blocks can be dyed:
-- Wool
-- Concrete
-- Regular Terracotta
-- Any Wood Planks
-- Glowstone
-- Bricks
+The [Supported Blocks](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Supported-Blocks) page has all of the blocks able to be dyed by a [Paintbrush](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Paintbrush).
 
 ### Will any more dyed blocks be added in the future?
 Yes, absolutely! The ideal goal is to have all blocks supported without needing to manually add them, however I'm not experienced enough with mod creation at the moment to make that happen quite yet. I definitely plan on adding full dye support to as many vanilla blocks as possible in the future!
