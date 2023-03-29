@@ -1,0 +1,40 @@
+# Seafoam's Dyeable Blocks v1.2.0
+Adjusted the mod to have a more Vanilla+ style of gameplay, and added in a new dyeable block!
+
+**Changes**
+- Added **Dyed Terracotta**! (List of [Supported Blocks](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Supported-Blocks))
+- Renamed Dyeable Paintbrush to [Paintbrush](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Paintbrush).
+- Dyed blocks are no longer crafted!
+	- Just use a [Paintbrush](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Paintbrush) on one of the dyed block's vanilla variant to dye it in the world!
+	- For blocks that can already be dyed in vanilla, a [Paintbrush](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Paintbrush) can be used on any color of it.
+	- This was done in another effort to make the mod more vanilla-like.
+- Adjusted [Color Essence](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Color-Essence).
+    - Item is now consumed on crafting, and is now only used in crafting a [Paintbrush](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Paintbrush).
+    - Adjusted recipe to use an **Iron Ingot** instead of a **Diamond**.
+    - Removed **Master Color Essence**.
+- Updated the icon image.
+
+**Bugfixes**
+- Using a *Paintbrush* while in Creative Mode no longer damages it.
+- Fixed a forge-exclusive bug that made the creative tab text not show correctly.
+
+# Version 1.1.0 - Simplicity Update
+*The goal of this update was to tweak things that were irritating, create better textures, and fix bugs.*
+
+**Changes**
+- Replaced Dynamic Dye with a [Dyeable Paintbrush](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Paintbrush).
+   - Complete with custom sprite for a better appearance.
+- Removed Monochrome, Warm, and Cool Dyes.
+   - They complicated the recipes too much.
+- Hid vanilla's "Dyed" message on tooltips.
+- Adjusted tooltip wording to be more concise.
+
+**Recipes**
+- [Dyeable Paintbrush](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Paintbrush)
+   - Shaped recipe, starting from the bottom, create a tower of a **Stick**, [Color Essence](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Color-Essence), and a **Feather**.
+- [Color Essence](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Color-Essence)
+   - Shapeless recipe, put **Red Dye**, **Blue Dye**, **Green Dye**, and a **Diamond** in a crafting table
+
+**Bugfixes**
+- Fixed a bug where small hex values would not appear with a full 6 characters
+- Fixed a Forge-exclusive bug preventing [Color Essence](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Color-Essence) from taking damage when crafting, instead consuming it every time
