@@ -1,4 +1,4 @@
-## The **Paintbrush** lets you color your world!
+The **Paintbrush** lets you color your world!
 ![Paintbrush](https://user-images.githubusercontent.com/124807123/228613565-7c95db12-4b80-4a07-9315-45ce80b537cc.png)   
 
 Use a Paintbrush on a [Supported Block](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Supported-Blocks) to color it! Watch out though, it'll break after using it for a while!  
