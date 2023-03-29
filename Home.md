@@ -18,4 +18,9 @@ A Vanilla+ mod that adds the ability to dye supported blocks to any RGB color!
 # More Info
 ### [Frequently Asked Questions](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/FAQ)
 ### [Supported Blocks](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Supported-Blocks)
-### [Version Changelog](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Changelog)
+### [Version Changelog](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Changelog)   
+<br/>
+
+![forge_64h](https://user-images.githubusercontent.com/124807123/227645367-691b282d-7a43-4467-b3fa-e52723f1e1ef.png) ![fabric_64h](https://user-images.githubusercontent.com/124807123/227645374-779c10a7-8798-4796-9532-74f96c80b17f.png)
+
+[![modrinth_64h](https://user-images.githubusercontent.com/124807123/227645045-dfb998e2-8876-4e21-b4f8-1aa542bb047f.png)](https://modrinth.com/mod/seafoams-dyeable-blocks)  [![curseforge_64h](https://user-images.githubusercontent.com/124807123/227645071-88451845-17e2-4713-8ff4-486b23fe1425.png)](https://www.curseforge.com/minecraft/mc-mods/seafoams-dyeable-blocks)   
