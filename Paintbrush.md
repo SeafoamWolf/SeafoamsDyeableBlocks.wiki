@@ -1,10 +1,8 @@
-## Paintbrush
+# Paintbrush
 
 ![Paintbrush](https://user-images.githubusercontent.com/124807123/228622762-b5349d2d-1b8b-4443-84b6-ea3d5a0043b1.png)
    
-***
-   
-## How to use
+# How to use
 
 Coloring a paintbrush works exactly like **Leather Armor**.   
    
@@ -21,8 +19,6 @@ Use a Paintbrush on a [Supported Block](https://github.com/SeafoamWolf/SeafoamsD
 
 Try having multiple paintbrushes in your hotbar to liven up the world!   
    
-***
-   
-## Recipe  
+# Recipe  
    
 ![Paintbrush512x](https://user-images.githubusercontent.com/124807123/228621728-ddad94a9-5c56-4e21-b836-89db1a20d308.png)
