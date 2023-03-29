@@ -1,17 +1,7 @@
-## **Color Essence** is the main crafting item of this mod.   
-It only has 128 durability in its base form, so you'll need to craft a new one when it breaks!  
-**Color Essence** is used in the crafting of the **Dyeable Paintbrush** and all Dyeable Blocks!
+**Color Essence** is a crafting item used in creating the [Paintbrush](https://github.com/SeafoamWolf/SeafoamsDyeableBlocks/wiki/Paintbrush).   
+   
+It had more uses in previous versions, but for simplicity it was turned into a simple crafting item.   
 
-***
-
-### **Color Essence Recipe** 
-
-![ColorEssence](https://user-images.githubusercontent.com/124807123/227633424-331d4535-0413-4fcc-b0c2-3467bba10cfe.png)
-
-
-***
-
-### **Master Color Essence Recipe**
-_This makes your color essence unbreakable, great for the late game!_   
-
-![image](https://user-images.githubusercontent.com/124807123/218864383-490f058c-8377-491d-a8aa-6d4088663e30.png)  
+## Recipe  
+   
+![ColorEssence512x](https://user-images.githubusercontent.com/124807123/228621817-d3df1cc6-34c3-42ba-ab26-6e4fb5dbc16b.png)
