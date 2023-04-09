@@ -1,4 +1,4 @@
-**As of version 1.2.0, the following blocks can be dyed:**
+**As of version 1.3.0, the following blocks can be dyed:**
 - Wool
   - Carpet
 - Concrete
@@ -13,3 +13,16 @@
   - Stained Glass Panes
 - Glowstone
 - Iron Bars
+
+***
+
+**Unique craftable blocks**
+- Wool
+  - Wool Stairs
+  - Wool Slabs
+- Concrete
+  - Concrete Stairs
+  - Concrete Slabs
+- Terracotta
+  - Terracotta Stairs
+  - Terracotta Slabs
