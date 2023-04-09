@@ -1,3 +1,37 @@
+# Version v1.3.0 - So Many New Blocks!
+Added a huge amount of new dyeable blocks, as well as a new tier of paintbrush!  
+  
+**New Blocks!**  
+- Added *Dyed Carpet*.  
+- Added *Dyed Iron Bars*.  
+- Added *Dyed Stained Glass* and *Dyed Stained Glass Pane*.  
+- Added Stairs and Slabs for the following blocks:  
+    - *Dyed Concrete*  
+	- *Dyed Wool*  
+	- *Dyed Terracotta*  
+	- *Dyed Planks*  
+	- *Dyed Bricks*  
+- For blocks that don't normally have stairs and slabs, craft them by using any type of their block in the respective shaped recipe!  
+
+**New Items**  
+- Added *Netherite Paintbrush*!  
+    - Upgrade a *Paintbrush* in a *Smithing Table* with a *Netherite Ingot* to upgrade it.  
+	- Shift and right click on any block to pick its color!  
+	- If the block isn't a dyed block, it'll pick the normal block's map color instead!  
+
+**Changes**  
+- Changed dyed blocks to drop the block that was initially dyed instead of the block itself.  
+    - For example, if you dyed *Oak Planks* and *Spruce Planks*, each one should drop whatever block it was initially.  
+- All paintbrushes can now be repaired with *Color Essence*.  
+    - Normal *Paintbrush* durability reduced to 256.  
+- Adjusted *Dyed Bricks* to not color the grout between the bricks.  
+- Adjusted tooltips on the paintbrushes.  
+- Updated the icon image.  
+  
+**Bugfixes**  
+- Fixed a bug where dyed terracotta wasn't mined faster with a pickaxe.  
+- Fixed a bug where dyed blocks in the inventory wouldn't show their color formatted correctly.  
+
 # Version 1.2.0 - Now Vanilla+
 Adjusted the mod to have a more Vanilla+ style of gameplay, and added in a new dyeable block!
 
