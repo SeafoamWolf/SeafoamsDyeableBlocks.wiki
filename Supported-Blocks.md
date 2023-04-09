@@ -1,7 +1,15 @@
 **As of version 1.2.0, the following blocks can be dyed:**
 - Wool
+  - Carpet
 - Concrete
-- Regular Terracotta
+- Terracotta
 - Any Wood Planks
-- Glowstone
+  - Any Wood Plank Stairs
+  - Any Wood Plank Slabs
 - Bricks
+  - Brick Stairs
+  - Brick Slabs
+- Stained Glass
+  - Stained Glass Panes
+- Glowstone
+- Iron Bars
