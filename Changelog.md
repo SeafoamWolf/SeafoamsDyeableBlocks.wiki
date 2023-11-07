@@ -1,3 +1,17 @@
+# Seafoam's Dyeable Blocks v1.4.0  
+Added the Dye Sponge, plus a set of new dyeable blocks!  
+  
+**New Blocks!**  
+- Added *Dyed Stripped Log*.  
+- Added *Dyed Stripped Wood*.  
+
+**New Items**  
+- Added the *Dye Sponge*!  
+    - Interact with a dyed block with a Dye Sponge in hand to return it to it's original block!  
+
+**Bugfixes**  
+- Fixed a bug on Forge where dyed blocks would not have their original blocks assigned correctly.  
+
 # Version v1.3.0 - So Many New Blocks!
 Added a huge amount of new dyeable blocks, as well as a new tier of paintbrush!  
   
