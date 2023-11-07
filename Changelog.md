@@ -9,6 +9,10 @@ Added the Dye Sponge, plus a set of new dyeable blocks!
 - Added the *Dye Sponge*!  
     - Interact with a dyed block with a Dye Sponge in hand to return it to it's original block!  
 
+**Changes**
+- The mod now comes in a combined jar that works for both Fabric and Forge!
+    - Fabric API is a required dependency on Fabric!
+
 **Bugfixes**  
 - Fixed a bug on Forge where dyed blocks would not have their original blocks assigned correctly.  
 
