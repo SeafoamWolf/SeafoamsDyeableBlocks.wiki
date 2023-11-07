@@ -6,6 +6,7 @@
 - Any Wood Planks
   - Any Wood Plank Stairs
   - Any Wood Plank Slabs
+- Stripped Logs and Wood
 - Bricks
   - Brick Stairs
   - Brick Slabs
