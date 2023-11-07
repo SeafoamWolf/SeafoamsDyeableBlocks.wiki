@@ -1,4 +1,4 @@
-**As of version 1.3.0, the following blocks can be dyed:**
+**As of version 1.4.0, the following blocks can be dyed:**
 - Wool
   - Carpet
 - Concrete
